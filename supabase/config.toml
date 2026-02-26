@@ -1,0 +1,4 @@
+project_id = "dctvucscnbbylsjwbnmt"
+
+[functions.astromine-chat]
+verify_jwt = false
