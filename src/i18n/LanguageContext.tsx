@@ -203,6 +203,34 @@ const translations: Record<string, Record<Lang, string>> = {
     ru: "© 2026 AstroMine AI. Все права защищены. Превращаем космические данные в горнодобывающую разведку.",
   },
 
+  // Eco Counter
+  "eco.title": { en: "Ecological", ru: "Экологический" },
+  "eco.titleHighlight": { en: "Earth Counter", ru: "Счётчик Земли" },
+  "eco.subtitle": {
+    en: "Asteroid mining doesn't harm the Earth — no deforestation, no toxic waste. See how much we save by mining resources in space instead.",
+    ru: "Добыча астероидов не наносит вреда Земле — нет вырубки лесов, нет токсичных отходов. Посмотрите, сколько мы экономим, добывая ресурсы в космосе.",
+  },
+  "eco.resource": { en: "Resource", ru: "Ресурс" },
+  "eco.earthMining": { en: "Earth Mining", ru: "Добыча на Земле" },
+  "eco.spaceMining": { en: "Space Mining", ru: "Добыча в космосе" },
+  "eco.co2": { en: "CO₂ Emissions", ru: "Выбросы CO₂" },
+  "eco.water": { en: "Water Usage", ru: "Расход воды" },
+  "eco.deforestation": { en: "Deforestation", ru: "Вырубка лесов" },
+  "eco.toxicWaste": { en: "Toxic Waste", ru: "Токсичные отходы" },
+  "eco.tPerKg": { en: "t/kg", ru: "т/кг" },
+  "eco.lPerKg": { en: "L/kg", ru: "л/кг" },
+  "eco.m2PerKg": { en: "m²/kg", ru: "м²/кг" },
+  "eco.kgPerKg": { en: "kg/kg", ru: "кг/кг" },
+  "eco.lessCO2": { en: "less CO₂", ru: "меньше CO₂" },
+  "eco.savingsDesc": {
+    en: "For every kilogram mined from this asteroid instead of Earth, the planet is spared pollution, deforestation, and toxic waste.",
+    ru: "За каждый килограмм, добытый с этого астероида вместо Земли, планета избавлена от загрязнения, вырубки и токсичных отходов.",
+  },
+  "eco.forestSaved": { en: "Forest saved", ru: "Лес сохранён" },
+  "eco.waterSaved": { en: "Water saved", ru: "Вода сохранена" },
+  "eco.co2Avoided": { en: "CO₂ avoided", ru: "CO₂ предотвращён" },
+  "eco.wastePrevented": { en: "Waste prevented", ru: "Отходы предотвращены" },
+
   // AI Chat
   "chat.missionIntel": { en: "Mission Intelligence", ru: "Разведка миссий" },
   "chat.askAbout": {
