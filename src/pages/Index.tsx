@@ -2,6 +2,8 @@ import StarBackground from "@/components/StarBackground";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/sections/HeroSection";
 import IdeaSection from "@/components/sections/IdeaSection";
+import EcoCounterSection from "@/components/sections/EcoCounterSection";
+
 import AsteroidsSection from "@/components/sections/AsteroidsSection";
 import NewsSection from "@/components/sections/NewsSection";
 import SolarSystemSection from "@/components/sections/SolarSystemSection";
@@ -18,6 +20,8 @@ const Index = () => (
       <main className="relative z-10">
         <HeroSection />
         <IdeaSection />
+        <EcoCounterSection />
+        
         <AsteroidsSection />
         <NewsSection />
         <SolarSystemSection />
